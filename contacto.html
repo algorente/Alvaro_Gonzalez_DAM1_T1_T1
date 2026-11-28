@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Monocromo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>MONOCROMO</h1>
+        <p class="subtitulo">Encargos, colaboraciones y copias impresas de la galería</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="informacion.html">Galería e Información</a></li>
+            <li><a href="contacto.html" class="activo">Contacto y Reservas</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Formulario de Contacto</h2>
+            <p>¿Te interesa adquirir una lámina impresa en papel baritado de alguna fotografía de la serie o proponer una sesión urbana? Rellena el formulario y me pondré en contacto contigo.</p>
+
+            <form action="#" method="post" class="formulario">
+                <fieldset>
+                    <legend>Datos de Contacto</legend>
+
+                    <label for="nombre">Nombre y apellidos:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo" required>
+
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+                    <label for="fecha">Fecha estimada (si es para una sesión):</label>
+                    <input type="date" id="fecha" name="fecha">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Motivo de la Consulta</legend>
+
+                    <label for="asunto">Selecciona el tipo de solicitud:</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">-- Elige una opción --</option>
+                        <option value="lamina_portada">Copia impresa: 00. Magazin Alimentar (Portada)</option>
+                        <option value="lamina_foto1">Copia impresa: 01. Entre sombras</option>
+                        <option value="lamina_foto2">Copia impresa: 02. Niebla sobre el asfalto</option>
+                        <option value="lamina_foto3">Copia impresa: 03. Take a Break</option>
+                        <option value="sesion">Sesión de retrato urbano en B&amp;N</option>
+                        <option value="colaboracion">Exposición o colaboración artística</option>
+                    </select>
+
+                    <p class="etiqueta-grupo">Acabado o formato preferido:</p>
+                    <div class="grupo-opciones">
+                        <label><input type="radio" name="formato" value="digital" checked> Archivo digital alta resolución</label>
+                        <label><input type="radio" name="formato" value="fineart"> Impresión Fine Art (30x40 cm)</label>
+                        <label><input type="radio" name="formato" value="enmarcado"> Impresión enmarcada lista para colgar</label>
+                    </div>
+
+                    <p class="etiqueta-grupo">Opciones extra:</p>
+                    <div class="grupo-opciones">
+                        <label><input type="checkbox" name="certificado" value="si"> Incluir certificado firmado de edición limitada</label>
+                        <label><input type="checkbox" name="newsletter" value="si"> Avisarme cuando publique nuevas series</label>
+                    </div>
+
+                    <label for="introduccion">Introducción y comentarios:</label>
+                    <textarea id="introduccion" name="introduccion" rows="5" placeholder="Cuéntame brevemente qué tienes en mente, medidas o cualquier duda..."></textarea>
+                </fieldset>
+
+                <div class="acciones-form">
+                    <button type="submit" class="btn-principal">Enviar Solicitud</button>
+                    <button type="reset" class="btn-secundario">Borrar Campos</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Monocromo — Portfolio Fotográfico | Proyecto Lenguaje de Marcas (1º DAM)</p>
+    </footer>
+
+</body>
+</html>

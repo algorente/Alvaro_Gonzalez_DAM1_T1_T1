@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<portfolio nombre="Monocromo" estilo="Blanco y Negro" anio="2026">
+    <fotografia id="F00" orientacion="horizontal">
+        <titulo>Magazin Alimentar</titulo>
+        <archivo>img/portada.jpg</archivo>
+        <categoria>Arquitectura y Documental</categoria>
+        <descripcion>Fachada simétrica de un comercio cerrado en Turnu Măgurele con plásticos en los escaparates y un hombre descansando en la penumbra izquierda.</descripcion>
+    </fotografia>
+    <fotografia id="F01" orientacion="vertical">
+        <titulo>Entre sombras</titulo>
+        <archivo>img/foto1.jpg</archivo>
+        <categoria>Calle y Documental</categoria>
+        <descripcion>Enmarcado natural oscuro que aísla a una mujer mirando su teléfono junto a un árbol bifurcado en un parque.</descripcion>
+    </fotografia>
+    <fotografia id="F02" orientacion="horizontal">
+        <titulo>Niebla sobre el asfalto</titulo>
+        <archivo>img/foto2.jpg</archivo>
+        <categoria>Urbana y Arquitectura</categoria>
+        <descripcion>Toma a ras de suelo en Bucarest con vapor sobre la calzada, vehículos y el Palacio del Parlamento al fondo.</descripcion>
+    </fotografia>
+    <fotografia id="F03" orientacion="horizontal">
+        <titulo>Take a Break</titulo>
+        <archivo>img/foto3.jpg</archivo>
+        <categoria>Vida Cotidiana</categoria>
+        <descripcion>Gato descansando al sol sobre un banco de madera junto a un vaso de café con el mensaje take a BREAK.</descripcion>
+    </fotografia>
+</portfolio>
